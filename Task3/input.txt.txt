@@ -1,0 +1,4 @@
+Rahul: rahul@gmail.com
+Amit: amit@yahoo.com
+Priya: priya123@gmail.com
+Company: support@example.com

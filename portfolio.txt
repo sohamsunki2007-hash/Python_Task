@@ -1,0 +1,6 @@
+INDIAN STOCK PORTFOLIO REPORT
+-----------------------------------
+TCS | Quantity: 2 | Amount: Rs.7200
+ICICIBANK | Quantity: 2 | Amount: Rs.2400
+
+Total Investment Value = Rs.9600

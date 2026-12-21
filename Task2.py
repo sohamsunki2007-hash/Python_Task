@@ -11,7 +11,7 @@ stock_prices = {
 total_investment = 0
 portfolio_details = []
 
-# Ask user how many stocks they want to buy
+# The user how many stocks they want to buy
 required_stocks = int(input("Enter number of stocks you want to buy: "))
 
 valid_stocks_added = 0

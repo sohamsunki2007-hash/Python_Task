@@ -14,7 +14,7 @@ def chatbot():
     while True:
         user = input("\nYou: ").lower().strip()
 
-        # Greetings
+        
         if user in ["hello", "hi", "hey", "hii", "good morning"]:
             print("Bot:", random.choice([
                 "Hello! How can I help you?",
@@ -31,7 +31,7 @@ def chatbot():
         elif user == "good night":
             print("Bot: Good night! Sweet dreams!")
 
-        # Personal questions
+        
         elif user == "how are you":
             print("Bot: I'm doing great! How about you?")
 
@@ -59,7 +59,7 @@ def chatbot():
         elif user == "what can you do":
             print("Bot: I can chat, tell jokes, motivate you, and answer questions.")
 
-        # Remember user's name
+        
         elif user == "my name":
             name = input("Bot: What is your name? ").strip()
             print("Bot: Nice to meet you,", name or "friend", "!")
@@ -70,7 +70,7 @@ def chatbot():
             else:
                 print("Bot: Not yet! Type 'my name' to introduce yourself.")
 
-        # Daily conversation
+        
         elif user == "what are you doing":
             print("Bot: I'm chatting with you!")
 
@@ -104,7 +104,7 @@ def chatbot():
         elif user == "i am excited":
             print("Bot: That's awesome! What's the good news?")
 
-        # Education
+      
         elif user == "what is python":
             print("Bot: Python is a popular and beginner-friendly programming language.")
 
@@ -150,7 +150,7 @@ def chatbot():
         elif user == "what is a variable":
             print("Bot: A variable stores a value in a program.")
 
-        # Motivation
+        
         elif user == "motivate me":
             print("Bot:", random.choice([
                 "Believe in yourself. You can do it!",
@@ -175,7 +175,7 @@ def chatbot():
         elif user == "i need confidence":
             print("Bot: Trust your abilities and keep practicing!")
 
-        # Entertainment
+   
         elif user in ["tell me a joke", "joke"]:
             jokes = [
                 "Why do programmers prefer dark mode? Because light attracts bugs!",
@@ -210,7 +210,7 @@ def chatbot():
         elif user == "sing a song":
             print("Bot: La la la! Coding all day, learning all the way!")
 
-        # General knowledge
+        
         elif user == "what is the capital of india":
             print("Bot: New Delhi is the capital of India.")
 
@@ -226,14 +226,14 @@ def chatbot():
         elif user == "how many days in a week":
             print("Bot: There are 7 days in a week.")
 
-        # Date and time
+       
         elif user == "what is the time":
             print("Bot: Current time is", datetime.now().strftime("%I:%M %p"))
 
         elif user == "what is today's date":
             print("Bot: Today's date is", datetime.now().strftime("%d-%m-%Y"))
 
-        # Friendly conversation
+        
         elif user == "thank you" or user == "thanks":
             print("Bot: You're always welcome!")
 
@@ -255,7 +255,7 @@ def chatbot():
         elif user == "can we be friends":
             print("Bot: Of course! I'm always here to chat.")
 
-        # Help
+      
         elif user == "help":
             print("\nBot: You can try these messages:")
             print("1. hello")

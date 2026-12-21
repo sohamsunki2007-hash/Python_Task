@@ -23,14 +23,14 @@ while incorrect_guesses < max_guesses:
 
     print("\nWord:", display_word)
 
-    # Check if player has guessed all letters
+
     if "_" not in display_word:
         print("Congratulations! You guessed the word:", word)
         break
 
     guess = input("Enter a letter: ").lower()
 
-    # Validate input
+   
     if len(guess) != 1 or not guess.isalpha():
         print("Please enter a single letter.")
         continue
